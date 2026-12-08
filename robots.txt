@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /cezam-web/
+Sitemap: https://dynnst.github.io/cezam-web/sitemap.xml
