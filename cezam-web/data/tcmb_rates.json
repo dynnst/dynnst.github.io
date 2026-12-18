@@ -1,12 +1,12 @@
 {
   "source": "TCMB Efektif Satış (BanknoteSelling)",
-  "date": "17.12.2026",
-  "bulletinNo": "2026/238",
-  "fetchedAt": "2026-12-17T18:02:22.070Z",
+  "date": "18.12.2026",
+  "bulletinNo": "2026/239",
+  "fetchedAt": "2026-12-18T17:51:55.380Z",
   "exchange": {
-    "USD": 51.3823,
-    "EUR": 54.9457,
-    "GBP": 65.7627,
+    "USD": 51.4011,
+    "EUR": 55.1148,
+    "GBP": 65.8768,
     "TRY": 1
   }
 }
